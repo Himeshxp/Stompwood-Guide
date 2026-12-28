@@ -3,7 +3,7 @@ body{background:white;color:#19352e;font:17px/1.6 system-ui,sans-serif;margin:0 
 header{text-align:center;padding:3.4rem 0 1.7rem}
 h1,h2,h3{line-height:1.15;letter-spacing:-.04em;margin:0 0 1rem}
 h1{font-size:clamp(2rem,9vw,5rem);font-weight:900;letter-spacing:-.065em;display:flex;align-items:center;justify-content:center;gap:.16em}
-img{image-rendering:pixelated}h1 img{width:1em}
+img{image-rendering:pixelated}h1 img{width:1.08em;height:1.08em;border-radius:22%;margin-right:.08em}
 .actions,nav{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
 .actions{margin:1.7rem 0 1.45rem}
 a{color:#086451;text-underline-offset:4px}
