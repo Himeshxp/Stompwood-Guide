@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+body{background:white;color:#19352e;font:17px/1.6 system-ui,sans-serif;margin:0 auto;width:min(94%,1024px)}
+header{text-align:center;padding:3.4rem 0 1.7rem}
+h1,h2,h3{line-height:1.15;letter-spacing:-.04em;margin:0 0 1rem}
+h1{font-size:clamp(2rem,9vw,5rem);font-weight:900;letter-spacing:-.065em;display:flex;align-items:center;justify-content:center;gap:.16em}
+img{image-rendering:pixelated}h1 img{width:1em}
+.actions,nav{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+.actions{margin:1.7rem 0 1.45rem}
+a{color:#086451;text-underline-offset:4px}
+.actions a,button{display:flex;align-items:center;justify-content:center;gap:.6em;background:#ffce50;color:#172e26;padding:.75em 1.35em;border:2px solid #172e26;box-shadow:0 4px #172e26;border-radius:9px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.actions a:last-child,button{background:#086451;color:white}
+.actions a:hover,button:hover{transform:translateY(-2px)}
+.actions a:active,button:active{transform:translateY(3px);box-shadow:none}
+svg{width:1.15em;fill:currentColor}
+header p,nav,#contact p{font-size:.92rem;color:#50665f}
+nav{gap:.35rem 1.5rem;font-weight:650;margin-top:1.7rem}
+.shots,.columns,.bosses{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.shots img{width:100%;border-radius:10px}
+section{max-width:850px;margin:auto;padding:2.5rem 0;border-bottom:1px solid #d6e2db}
+h2{font-size:2rem}h3{margin:1.25rem 0 .5rem}p{margin:.5rem 0 1rem}
+.columns{gap:3rem}dl{display:grid;grid-template-columns:1fr auto;margin:0}dd{font-weight:600;margin:0}dt,dd,td,th{padding:.4rem;border-bottom:1px solid #e3ebe7}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:.94rem}th{background:#f1f7f4}td:last-child,th:last-child{text-align:right}
+.bosses{grid-template-columns:repeat(4,1fr);font-size:.95rem}
+article img{display:block;width:min(100%,164px);margin:auto}article h3{margin:.4rem 0}
+details{border-top:1px solid #d6e2db;padding:.85rem 0;overflow:auto}summary{cursor:pointer;font-weight:700}
+label{font-weight:600}input,textarea{display:block;width:100%;padding:.6rem;border:1px solid #91a89e;border-radius:5px;font:inherit;margin:.25rem 0 1rem}button{margin-bottom:1.5rem}
+@media(max-width:700px){header{padding-top:2rem}.actions{gap:.55rem}.actions a{font-size:clamp(12px,3.5vw,16px);padding:.85em .75em;gap:.3em}.shots,.columns{grid-template-columns:1fr;gap:.65rem}.bosses{grid-template-columns:1fr 1fr}section{padding:1.75rem .5rem}table{font-size:.84rem}body{font-size:16px}}
